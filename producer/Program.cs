@@ -1,3 +1,4 @@
+using MassTransit;
 using producer;
 var builder = WebApplication.CreateBuilder(args);
 
